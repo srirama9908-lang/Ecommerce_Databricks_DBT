@@ -1,0 +1,17 @@
+models:
+   - name: products
+     description: "This is the silver_t schema"
+     columns:
+       - name: product_id
+         description: "The unique identifier for each product."
+         tests:
+           - not_null
+           - unique
+       - name: product_name
+         description: "The name of the product."
+         tests:
+           - not_null
+       - name: category
+         description: "The category to which the product belongs."
+       - name: price
+         description: "The price of the product."

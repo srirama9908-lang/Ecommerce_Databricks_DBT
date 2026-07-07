@@ -1,0 +1,37 @@
+ecommerce_e2e:
+  outputs:
+    dev:
+      catalog: walmart
+      host: dbc-94975154-99b8.cloud.databricks.com
+      http_path: /sql/1.0/warehouses/78320b61eaa6ab06
+      schema: dbt_schema
+      threads: 1
+      token: dapi39d2a5d4a03c93e0774a42bd094a4d1d
+      type: databricks
+  target: dev
+inpatient_dbt:
+  outputs:
+    dev:
+      account: gnfbmfc-ej10612
+      database: HMS_AGENT
+      password: Srinu@199234567
+      role: ACCOUNTADMIN
+      schema: HOSPITAL
+      threads: 1
+      type: snowflake
+      user: RAMU
+      warehouse: COMPUTE_WH
+  target: dev
+ottnetflix:
+  outputs:
+    dev:
+      account: ac15261.ap-southeast-1
+      database: OTT
+      password: Srinu@19923456789
+      role: ACCOUNTADMIN
+      schema: STAGING
+      threads: 1
+      type: snowflake
+      user: RAJ
+      warehouse: COMPUTE_WH
+  target: dev
